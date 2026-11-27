@@ -1,0 +1,17 @@
+include *.rst
+include cortical_sim/__init__.py 
+
+recursive-include cortical_sim/mod *
+
+recursive-include cortical_sim *.py
+recursive-include cortical_sim *.ipynb
+
+recursive-include cortical_sim *.css
+recursive-include cortical_sim *.js
+
+### Exclude
+
+exclude Makefile pytest.ini .circleci
+exclude CONTRIBUTING.rst
+recursive-exclude cortical_sim *.pyc
+recursive-exclude doc *

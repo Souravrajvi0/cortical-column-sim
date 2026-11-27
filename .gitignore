@@ -1,0 +1,65 @@
+# this package build
+cortical_sim/mod/x86_64/
+cortical_sim/mod/arm64/
+
+# Distribution / packaging
+.Python
+dist/
+*.egg*
+build
+coverage
+*.xml
+
+# Virtual environments
+.venv
+env/
+venv/
+ENV/
+VENV/
+uv.lock
+
+# Sphinx documentation
+doc/_build/**
+pip-log.txt
+.coverage
+tags
+cover
+
+# IDE programs
+.cursor/
+.idea/
+.vscode/
+
+# AI and LLMs
+.claude/
+.codex/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# Downloaded or created during testing
+.pytest_cache
+dpl.txt
+dpl2.txt
+saved_network.json
+survey_seen.json
+yes_trial_S1_ERP_all_avg.txt
+cortical_sim/param/base.json
+cortical_sim/param/default.param
+cortical_sim/param/empty.json
+cortical_sim/param/ERPYes100Trials.json
+cortical_sim/param/ERPYes100Trials.param
+dipole_duecker_output_new.txt
+spikes_duecker_output_new.txt
+dipole_duecker_output_old.txt
+spikes_duecker_output_old.txt
+cortical_sim/param/default.hdf5
+
+
+# Caches, compilations, and other
+*.pyc
+__pycache__
+.cache
+.ipynb_checkpoints
+*.log
+.DS_Store
